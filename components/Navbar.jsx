@@ -18,8 +18,8 @@ export default function Navbar() {
 
   const menuItems = [
     { label: 'Ventas', href: '#ventas' },
-    { label: 'Desarrollos', href: '#desarrollos' },
-    { label: 'Construcción', href: '#metricas' },
+    { label: "Construcción", href: "#metricas" },
+    label: "Desarrollos", href: "#desarrollos" },
     { label: 'Contacto', href: '#contacto' },
   ];
 
