@@ -110,7 +110,7 @@ export default function Contacto() {
               <div>
                 <h4 className="font-semibold text-[#f5f5f5] mb-1">Ubicación</h4>
                 <p className="text-[#f5f5f5]/60">
-                  Avenida Andrés Bello 2711<br />
+                  Luis Rodriguez Velasco N°4717 OF N°2 <br />
                   Las Condes, Santiago, Chile<br />
                   Región Metropolitana
                 </p>
